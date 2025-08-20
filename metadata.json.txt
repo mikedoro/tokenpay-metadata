@@ -1,0 +1,8 @@
+{
+  "name": "Token Pay",
+  "symbol": "TPAY",
+  "description": "Token Pay is a Solana-based digital token for fast and easy payments. Crypto-Enabled Peer-to-Peer payments. Payments are instant, with low or zero fees, depending on the Blockchain network. Individual can transfer money split bills settled debts with friends and family.   Can be used for gifting tokens and provide individuals with an introduction to the cryptocurrency mainstream.",
+  "image": "https://raw.githubusercontent.com/mikedoro/tokenpay-metadata/main/tokenpay.png",
+  "extensions",
+  "tags": ["utility", "payments"]
+}
